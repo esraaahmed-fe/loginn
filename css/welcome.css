@@ -1,0 +1,38 @@
+body{
+  background-color: #24353f;
+     height: 100vh;
+}
+main{
+     height: 80vh;
+}
+.navbar{
+  background-color: #24353f !important;   
+ box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.navbar a{
+    color:#fff !important;
+}
+
+h1{
+  color: #17A2B8 !important;
+  line-height: 1.2 !important;
+  font-family: "Titillium Web", sans-serif !important;
+  font-size: 40px !important;
+  font-weight: 500 !important;
+}
+
+.container{
+      box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+      width:60%;
+ 
+   
+}
+.nav-item a{
+      color:#CED4DA !important;
+      margin-top: 10px;
+      transition: all 0.3s ease;
+}
+
+.nav-item a:hover{
+     background-color:#FFC107 !important ;
+}
